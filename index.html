@@ -22,7 +22,7 @@
         .event-logo {
             height: auto;
             width: 80%;
-            max-width: 400px;
+            max-width: 600px;
             margin: 0 auto 40px auto;
             display: block;
         }
@@ -47,7 +47,7 @@
 <body>
     <div>
         <img class="event-logo" src="/logo.png" alt="Event Logo" loading="lazy"/>
-        <h2 id="subtitle" style="text-align: center;">Download the app</h2>
+        <h2 id="subtitle" style="text-align: center;">Get the official festival app with day-by-day schedule, artist descriptions and more!</h2>
 
         <div class="store-buttons">
             <a id="iosLink" href="https://apps.apple.com/app/id6743051117" target="_blank" rel="noopener noreferrer">
@@ -76,11 +76,11 @@
             if (isAndroid) {
                 document.getElementById("iosLink").style.display = "none";
                 androidLink.href = "market://details?id=dk.mse.acw";
-               // document.getElementById("subtitle").textContent = "Android 10+";
+                document.getElementById("subtitle").textContent = "Get the app\n(Android 10+)";
             } else if (isIOS) {
                 document.getElementById("androidLink").style.display = "none";
                 iosLink.href = "itms-apps://itunes.apple.com/app/id6743051117";
-              //  document.getElementById("subtitle").textContent = "iOS 17+";
+                document.getElementById("subtitle").textContent = "Get the app\n(iOS 17+)";
             }
         };
     </script>
